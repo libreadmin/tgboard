@@ -1,0 +1,21 @@
+[program:{{process_name}}]
+
+; The command that will be run when this program is started
+command={{command}}
+
+; A file path representing a directory to which supervisord should temporarily chdir before exec’ing the child.
+directory={{directory}}
+
+; Instruct supervisord to use this UNIX user account as the account which runs the program
+; he user can only be switched if supervisord is run as the root user.
+; If supervisord can’t switch to the specified user, the program will not be started.
+user={{user}}
+
+; If true, this program will start automatically when supervisord is started.
+autostart=true
+
+; Specifies if supervisord should automatically restart a process if it exits when it is in the RUNNING state.
+autorestart=unexpected
+
+; The total number of seconds which the program needs to stay running after a startup to consider the start successfu
+startsecs=0

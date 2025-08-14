@@ -1,0 +1,7 @@
+{
+    "patches": {
+        "danog/madelineproto": {
+            "Support Full Datacenter": "patches/danog/MTProto.patch"
+        }
+    }
+}

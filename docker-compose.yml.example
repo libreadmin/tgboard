@@ -1,0 +1,21 @@
+services:
+  web:
+    build: .
+    image: tg_board:0.0.1
+    labels:
+      project_name: tg_board
+    volumes:
+      - .:/var/www/html/
+    environment:
+      - PHP_EXTENSION_XDEBUG=0
+      - ENV=develop
+      - DB_CONNECTION=mysql
+      - DB_HOST=host.docker.internal
+      - DB_DATABASE=tg_board
+      - DB_USERNAME=root
+      - DB_PASSWORD=root
+      - ADMIN_ROUTE_PREFIX=admin
+    ports:
+      - 80:80
+    extra_hosts:
+        - "host.docker.internal:host-gateway"
